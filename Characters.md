@@ -1,8 +1,22 @@
 # Characters
 
 ## Player Characters
+- Lydia
+- Ceres
+- Veronica
+- Feather
+- Franklin Thomas
+- Junk
+- Otto & Troll
+- Durio
+- Little Luin
 
 ## Important NPCs
+- Aurora
+- Kaylen
+- Juniper
+- Sarah
+- Vid Pashiro
 - [Annabel Jiang](../wiki/Annabel)
 - [Zoe Jiang](../wiki/Zoe)
 - [Corey](../wiki/Corey)
@@ -24,3 +38,4 @@
 - Dirk Howitzer
 - Regina Sally
 - [Jessica Dawson](../wiki/Jessica)
+- Big Luin
