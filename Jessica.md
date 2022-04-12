@@ -1,0 +1,1 @@
+Another person trapped in [The Nowhere House](../wiki/TheNowhereHouse). Encountered Farm Party briefly before getting pulled deeper into the House.
