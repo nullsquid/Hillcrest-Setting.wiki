@@ -4,7 +4,7 @@
 
 
 ## Important NPCs
-[Annabel Jiang](/Annabel)
-[Zoe Jiang](/Zoe)
+[Annabel Jiang](..wiki/Annabel)
+[Zoe Jiang](..wiki/Zoe)
 
 ## Background NPCs
