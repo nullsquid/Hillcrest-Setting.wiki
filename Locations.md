@@ -1,6 +1,19 @@
 ## Mundane Locations
+- The Hideout
+- Heavy Meta
+- Veronica's House
+- Gorby's
+- The Industrial Park (NOTE: would love a better name for this)
+- Grocery Cornucopia
+- The Northern Woods (also want a better name for this)
+- Durio's Farm
+- The Luin Farm
+- The Dead Farm
+- Feather's House
 
 ## Corporate Locations
-[RSL R&D Zero](../wiki/RSL-Campus)
+- [RSL R&D Zero](../wiki/RSL-Campus)
+- [The Spear St. Detention Community](../wiki/Spear-St-Prison)
 
 ## Strange Locations
+- [The Nowhere House](../wiki/The-Nowhere-House)
