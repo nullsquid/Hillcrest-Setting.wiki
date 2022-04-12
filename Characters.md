@@ -15,7 +15,7 @@
 - Aurora
 - Kaylen
 - Juniper
-- Sarah
+- Sarah Ruso
 - Vid Pashiro
 - [Annabel Jiang](../wiki/Annabel)
 - [Zoe Jiang](../wiki/Zoe)
@@ -39,3 +39,6 @@
 - Regina Sally
 - [Jessica Dawson](../wiki/Jessica)
 - Big Luin
+- Metaldog
+- Dianna Garet
+- 
