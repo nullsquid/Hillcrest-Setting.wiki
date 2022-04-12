@@ -14,7 +14,7 @@
 	+ Pashiro Hardware
 	+ Smoothie Jake's Smoothie Shack
 	+ The Thinkinarium
-	+ Kieth and Betty's Transistor Emporium
+	+ Keith and Betty's Transistor Emporium
 ## Corporate Locations
 - [RSL R&D Zero](../wiki/RSL-Campus)
 - [The Spear St. Detention Community](../wiki/Spear-St-Prison)
