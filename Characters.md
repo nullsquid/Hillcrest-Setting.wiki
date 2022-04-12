@@ -4,8 +4,8 @@
 - Lydia
 - Ceres
 - Veronica
-- Feather
-- Franklin Thomas
+- Feather Thomas
+- Franklin
 - Junk
 - Otto & Troll
 - Durio
