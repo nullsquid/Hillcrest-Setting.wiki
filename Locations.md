@@ -10,7 +10,8 @@
 - The Luin Farm
 - The Dead Farm
 - Feather's House
-
+- Hillcrest Mall (Name pending)
+	+ Stores
 ## Corporate Locations
 - [RSL R&D Zero](../wiki/RSL-Campus)
 - [The Spear St. Detention Community](../wiki/Spear-St-Prison)
