@@ -10,8 +10,11 @@
 - [Abigail "A5hma" Chessik](../wiki/MsChessik)
 
 ## Weird NPCs
-- [Ryza Alistair](../wiki/Ryza)
 - [Saam](../wiki/Saam)
+- [0](../wiki/Zero)
+
+## Antagonistic NPCs
+- [Ryza Alistair](../wiki/Ryza)
 
 ## Background NPCs
 - Lark
