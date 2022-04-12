@@ -8,7 +8,7 @@
 - The Northern Woods (also want a better name for this)
 - Durio's Farm
 - The Luin Farm
-- The Dead Farm
+- The Dead Barn
 - Feather's House
 - Hillcrest Mall (Name pending)
 	+ Pashiro Hardware
