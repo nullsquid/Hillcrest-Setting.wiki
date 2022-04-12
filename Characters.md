@@ -26,6 +26,7 @@
 ## Weird NPCs
 - [Saam](../wiki/Saam)
 - [0](../wiki/Zero)
+- ANIA
 
 ## Antagonistic NPCs
 - [Ryza Alistair](../wiki/Ryza)
