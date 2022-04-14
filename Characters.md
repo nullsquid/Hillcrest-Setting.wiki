@@ -9,10 +9,10 @@
 - Junk
 - Otto & Troll
 - Durio
-- Little Luin
+- [Little Luin](../wiki/Luin)
 
 ## Important NPCs
-- Aurora
+- [Aurora](../wiki/Aurora)
 - Kaylen
 - Juniper
 - Sarah Ruso
