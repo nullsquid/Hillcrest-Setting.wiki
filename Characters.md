@@ -16,7 +16,7 @@
 - Kaylen
 - Juniper
 - Sarah Ruso
-- Vid Pashiro
+- [Vid Pashiro](../wiki/Vid)
 - [Annabel Jiang](../wiki/Annabel)
 - [Zoe Jiang](../wiki/Zoe)
 - [Corey](../wiki/Corey)
