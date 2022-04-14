@@ -27,6 +27,8 @@
 - [Saam](../wiki/Saam)
 - [0](../wiki/Zero)
 - ANIA
+- [Melanie Herschfeldt](../wiki/Melanie)
+- [Lenore Mora](../wiki/Lenore)
 
 ## Antagonistic NPCs
 - [Ryza Alistair](../wiki/Ryza)
