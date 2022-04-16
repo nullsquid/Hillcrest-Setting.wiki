@@ -1,0 +1,1 @@
+A beach by the ruins of a flooded out radio observatory. The parabolic dish is partially deconstructed, but funds for the project dried up leaving behind the skeleton of the structure.
