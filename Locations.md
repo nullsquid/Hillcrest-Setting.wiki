@@ -15,6 +15,7 @@
 	+ Smoothie Jake's Smoothie Shack
 	+ The Thinkinarium
 	+ Keith and Betty's Transistor Emporium
+- Minerva's Point
 ## Corporate Locations
 - [RSL R&D Zero](../wiki/RSL-Campus)
 - [The Spear St. Detention Community](../wiki/Spear-St-Prison)
