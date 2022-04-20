@@ -16,6 +16,7 @@
 	+ The Thinkinarium
 	+ Keith and Betty's Transistor Emporium
 - [Minerva's Point](../wiki/MinervasPoint)
+- [Auburn Garden Plaza](../wiki/AuburnGarden)
 ## Corporate Locations
 - [RSL R&D Zero](../wiki/RSL-Campus)
 - [The Spear St. Detention Community](../wiki/Spear-St-Prison)
