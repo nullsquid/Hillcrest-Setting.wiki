@@ -29,6 +29,7 @@
 - ANIA
 - [Melanie Herschfeldt](../wiki/Melanie)
 - [Lenore Mora](../wiki/Lenore)
+- ARIA
 
 ## Antagonistic NPCs
 - [Ryza Alistair](../wiki/Ryza)
@@ -44,4 +45,5 @@
 - Big Luin
 - Metaldog
 - Dianna Garet
-- 
+- Fredrick Jacobson (english teacher)
+- Coach Chad Ryans
